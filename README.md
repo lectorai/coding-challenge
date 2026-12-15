@@ -8,4 +8,4 @@ Für LLM-Aufrufe bekommst du einen Key für unser LiteLLM unter llm.lector.ai. C
 
 Steck nicht mehr als 4 Stunden hinein. Was in der Zeit nicht fertig wird, darf unfertig bleiben.
 
-Abgabe: ein privates Git-Repository, zu dem du uns einlädst. Wen genau, sagen wir dir zusammen mit dem Key.
+Abgabe: ein Git-Repository mit vollständiger History, entweder privat auf GitHub mit Einladung an uns oder als gezipptes Bare-Repo (`git clone --bare`). Wen du einlädst bzw. wohin du es schickst, sagen wir dir zusammen mit dem Key.
